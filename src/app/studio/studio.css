@@ -1,0 +1,396 @@
+.studio {
+  display: flex;
+  height: 100dvh;
+  overflow: hidden;
+  font-size: 15px;
+  background: #f7f9fd;
+}
+.studio aside {
+  display: flex;
+  flex-direction: column;
+  width: 268px;
+  background: #eaf0fa;
+  padding: 24px 18px;
+  gap: 8px;
+  flex: none;
+}
+.studio aside > .row,
+.studio dialog > .row {
+  justify-content: space-between;
+  margin-bottom: 22px;
+  display: flex;
+}
+.studio .logo {
+  font-size: 25px;
+}
+.studio .logo img {
+  width: 42px;
+}
+.studio aside > button,
+.project > button:first-child,
+.popup button {
+  justify-content: flex-start;
+  border-radius: 9px;
+  min-height: 43px;
+  padding: 9px 12px;
+  overflow-wrap: anywhere;
+}
+.studio aside > button.btn {
+  height: 46px;
+}
+.studio aside > button:not(.btn):hover,
+.project button:hover,
+.current,
+.popup button:hover,
+.popup button[aria-pressed="true"] {
+  background: #dbe4f8;
+}
+.recent {
+  flex: 1;
+  overflow: auto;
+  margin-top: 23px;
+}
+.recent h3,
+.recent p,
+time,
+.hint {
+  font-size: 13px;
+  color: var(--gray);
+  letter-spacing: 0;
+  margin: 8px 12px;
+}
+.project {
+  display: flex;
+  align-items: center;
+}
+.project button:first-child {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+  text-align: left;
+}
+.project strong,
+header span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 550;
+}
+.project time {
+  margin: 0;
+  font-size: 12px;
+}
+.studio main {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.studio header {
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  gap: 14px;
+  font-weight: 600;
+  font-size: 17px;
+}
+.studio header button:last-child,
+.controls .send,
+.designs button svg:last-child:not(:first-child) {
+  margin-left: auto;
+}
+.workspace {
+  width: min(780px, 95%);
+  margin: 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 8px 12px;
+}
+.empty {
+  justify-content: center;
+  padding-bottom: 9vh;
+  overflow-y: auto;
+}
+.empty section {
+  text-align: center;
+  margin-bottom: 34px;
+}
+.mini {
+  width: 77px;
+  margin: auto auto 18px;
+  transform: rotate(-8deg);
+}
+.workspace h1 {
+  font-size: clamp(28px, 4vw, 48px);
+}
+.empty section p {
+  font-size: 18px;
+  margin-top: 12px;
+}
+.composer,
+.popup {
+  background: white;
+  border: 1px solid #ced7e9;
+  border-radius: 20px;
+  box-shadow:
+    0 7px 25px #3249850c,
+    0 2px 4px #12172a08;
+  padding: 16px;
+}
+.composer:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #405ff518;
+}
+.composer textarea {
+  outline: none;
+  width: 100%;
+  resize: none;
+  padding: 4px;
+  font-size: 17px;
+}
+.controls {
+  display: flex;
+  gap: 9px;
+  position: relative;
+  align-items: center;
+}
+.controls > button,
+.thread select,
+.thread input,
+.studio dialog input:not([type="checkbox"]),
+.popup input {
+  background: #f6f8fc;
+  border: 1px solid var(--line);
+  height: 40px;
+  border-radius: 9px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+.controls > button:hover {
+  border-color: #8098ff;
+}
+.controls .send {
+  background: var(--blue);
+  color: white;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 12px;
+}
+.controls img,
+.bubble img {
+  width: 35px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.controls > button img {
+  animation: hop 0.3s;
+}
+@keyframes hop {
+  50% {
+    transform: translateY(-4px);
+  }
+}
+.hint {
+  text-align: center;
+  margin: 14px 0;
+}
+.popup {
+  position: absolute;
+  bottom: 52px;
+  left: 0;
+  padding: 7px;
+  border-radius: 12px;
+  display: grid;
+  width: min(275px, 100%);
+  max-height: min(40dvh, 340px);
+  overflow: auto;
+  z-index: 4;
+}
+.popup img {
+  width: 54px;
+  height: 30px;
+}
+.popup input {
+  width: 100%;
+}
+.refs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.refs > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  background: #edf2fa;
+  border-radius: 7px;
+  max-width: 200px;
+  margin: 6px 0;
+  font-size: 13px;
+}
+.refs span span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.refs img {
+  width: 38px;
+  height: 34px;
+  object-fit: cover;
+}
+.notice {
+  color: #374b99;
+  background: #e8edff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  overflow: auto;
+  max-height: 130px;
+  overflow-wrap: anywhere;
+  margin: 8px 0;
+}
+.notice button {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.thread {
+  flex: 1;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  padding: 18px 6px;
+}
+.bubble {
+  width: fit-content;
+  max-width: 90%;
+  background: #e8eefd;
+  margin-left: auto;
+  padding: 16px 20px;
+  border-radius: 15px;
+  white-space: pre-wrap;
+}
+.bubble > .row {
+  display: flex;
+  margin-top: 12px;
+  font-size: 13px;
+}
+.saved {
+  margin: 22px 0;
+  color: var(--gray);
+}
+.studio h2 {
+  font-size: 26px;
+}
+.thread section > .row,
+.thread form {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+.thread summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+.thread summary img {
+  width: 20%;
+}
+.thread summary small {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.thread video {
+  max-height: 450px;
+  background: black;
+  width: 100%;
+  border-radius: 12px;
+}
+.studio dialog {
+  width: min(420px, 95%);
+  padding: 25px;
+}
+.studio dialog label input:not([type="checkbox"]) {
+  width: 100%;
+  margin: 12px 0;
+}
+.scrim {
+  position: fixed;
+  inset: 0;
+  background: #10172a77;
+  z-index: 8;
+}
+.studio aside {
+  z-index: 9;
+}
+@media (max-width: 760px) {
+  .studio aside {
+    position: fixed;
+    inset: 0 auto 0 0;
+  }
+  .controls > button span {
+    display: none;
+  }
+  .composer {
+    padding: 12px;
+  }
+  .empty section p {
+    font-size: 15px;
+  }
+  .studio header {
+    padding: 8px;
+  }
+  .workspace {
+    width: 98%;
+  }
+  .notice {
+    flex-wrap: wrap;
+  }
+  .hint {
+    font-size: 11px;
+  }
+  .empty {
+    justify-content: safe center;
+  }
+  .controls > button {
+    padding: 0 9px;
+  }
+  .studio .btn {
+    height: 44px;
+  }
+  .popup {
+    max-height: 32dvh;
+  }
+}
+@media (max-height: 620px) {
+  .empty section {
+    display: none;
+  }
+  .empty {
+    justify-content: flex-end;
+  }
+}
+.studio .designs {
+  max-height: min(47dvh, 345px);
+}
+.studio .designs button {
+  min-height: 42px;
+  padding: 6px 10px;
+}
+.studio .designs button:last-child svg:first-child {
+  width: 54px;
+}
+.studio .designs button[aria-pressed="true"] {
+  color: #2745d3;
+}
